@@ -1,0 +1,71 @@
+# build tools and shell
+base-devel
+git
+sudo
+zsh
+neovim
+unzip
+jq
+pacman-contrib
+pciutils
+# Hyprland desktop
+hyprland
+hyprlock
+hypridle
+quickshell
+qt6-wayland
+qt6-svg
+qt6-imageformats
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+xdg-user-dirs
+# login screen (SDDM's default greeter needs Xorg)
+sddm
+xorg-server
+# apps
+kitty
+firefox
+nautilus
+nautilus-python
+yazi
+mpv
+yt-dlp
+ffmpeg
+# tools used by the config
+wl-clipboard
+cliphist
+grim
+slurp
+libnotify
+udiskie
+udisks2
+gvfs
+brightnessctl
+playerctl
+# audio, bluetooth, wi-fi
+pipewire
+pipewire-pulse
+pipewire-alsa
+wireplumber
+wiremix
+bluez
+bluez-utils
+bluetui
+impala
+# theming
+adw-gtk-theme
+gsettings-desktop-schemas
+papirus-icon-theme
+capitaine-cursors
+# fonts
+ttf-jetbrains-mono-nerd
+ttf-cascadia-mono-nerd
+adwaita-fonts
+noto-fonts
+noto-fonts-emoji
+# services
+tailscale
+syncthing
+docker
+docker-compose
+docker-buildx
